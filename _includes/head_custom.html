@@ -1,0 +1,17 @@
+<link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}">
+<link rel="icon" href="{{ '/assets/img/favicon.ico' | relative_url }}" sizes="any">
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const titleLink = document.querySelector('.site-title');
+    if (!titleLink || titleLink.querySelector('img')) return;
+    const img = document.createElement('img');
+    img.src = "{{ '/assets/img/logotipo.png' | relative_url }}";
+    img.alt = "Logo";
+    img.className = "site-logo";
+    titleLink.prepend(img);
+  });
+</script>
+<script>
+  window.MathJax = { tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']] } };
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
