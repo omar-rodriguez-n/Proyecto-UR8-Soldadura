@@ -12,7 +12,7 @@ nav_order: 9
 |---|---|
 | [`codigo/proyecto_soldadura_UR8L.m`](https://github.com/omar-rodriguez-n/Proyecto-UR8-Soldadura/blob/main/codigo/proyecto_soldadura_UR8L.m) | Programa principal: cinemática directa, LM, trayectorias, control cinemático, resultados y simulación |
 | [`codigo/armar_celda_UR8L.m`](https://github.com/omar-rodriguez-n/Proyecto-UR8-Soldadura/blob/main/codigo/armar_celda_UR8L.m) | Arma la celda en RoboDK (se corre una sola vez) |
-| `codigo/objetos_estacion/` | STL de la mesa, la pieza en T, el pedestal, la reja y el cordón |
+| `codigo/objetos_estacion/` | STL de la mesa, la pieza en T, los soportes laterales, los puntos de soldadura, el pedestal, la reja y el cordón |
 | `estacion/celda_soldadura_UR8L.rdk` | Estación de RoboDK lista |
 | `estacion/UR8-Long.robot`, `estacion/Generic-Welding-Gun-Over-arm.tool` | Robot y antorcha de la librería de RoboDK |
 

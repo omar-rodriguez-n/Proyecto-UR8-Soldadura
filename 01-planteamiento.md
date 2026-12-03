@@ -25,7 +25,10 @@ Si la velocidad cambia, el cordón sale más grueso o más delgado. Si la antorc
 | Robot | UR8 Long (alcance ≈ 1.75 m), sobre un pedestal de 600 mm |
 | Efector final | *Generic Welding Gun (Over-arm)* de la librería de RoboDK |
 | Pieza | T de acero de 1/4" (6.35 mm) sobre una mesa de soldadura |
+| Fijación | Dos soportes laterales que prensan la placa parada por sus dos caras, y dos puntos de soldadura en los extremos de la junta |
 | Seguridad | Reja perimetral de 1.8 m |
+
+**¿Cómo se queda parada la placa?** Como en una celda real, antes del cordón la placa vertical se puntea en los extremos de la junta y se sujeta con una prensa en cada extremo. Los soportes van fuera del tramo que se suelda, así la antorcha trabaja libre.
 
 ## Estándar de soldadura
 

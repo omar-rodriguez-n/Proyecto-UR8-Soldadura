@@ -6,7 +6,7 @@ nav_order: 7
 
 # 6. Simulación en RoboDK
 
-MATLAB calcula toda la trayectoria y se la manda a RoboDK a través de la API `Robolink`. La estación (`estacion/celda_soldadura_UR8L.rdk`) trae el robot, la antorcha, la celda y dos targets, `Inicio cordon` y `Fin cordon`. El control lee de ellos dónde está el cordón, así que si se mueve la pieza basta con mover los targets.
+MATLAB calcula toda la trayectoria y se la manda a RoboDK a través de la API `Robolink`. La estación (`estacion/celda_soldadura_UR8L.rdk`) trae el robot, la antorcha, la celda, la pieza con sus soportes laterales y punteos, y dos targets, `Inicio cordon` y `Fin cordon`. El control lee de ellos dónde está el cordón, así que si se mueve la pieza basta con mover los targets.
 
 ## Revisión de colisiones
 
