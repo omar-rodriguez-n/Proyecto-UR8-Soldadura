@@ -24,7 +24,7 @@ end
 fprintf('Robot configurado:\t %s \n', robot.Name()) %imprimimos para asegurarnos que configuramos adecuadamente
 
 carpeta = fullfile(fileparts(mfilename('fullpath')), 'objetos_estacion');
-if exist(fullfile(carpeta,'pedestal.stl'),'file') ~= 2
+if exist(fullfile(carpeta,'pedestal.stl'),'file') ~= 2 || exist(fullfile(carpeta,'soportes_laterales.stl'),'file') ~= 2
     error('No se encontraron los STL en %s', carpeta)
 end
 
@@ -37,7 +37,10 @@ RDK.Render(0);
 
 %% Borrar objetos anteriores
 nombres = {'Pedestal','Mesa de soldadura','Pieza en T','Celda de seguridad', ...
-           'pedestal','mesa_soldadura','pieza_T','celda_seguridad','cordon_segmento'};
+           'pedestal','mesa_soldadura','pieza_T','celda_seguridad','cordon_segmento', ...
+           'Soportes laterales','Puntos de soldadura', ...
+           'soportes_laterales','puntos_soldadura', ...
+           'Escuadras 90','Sujetadores','escuadras_90','sujetadores_palanca'};
 for k=1:50
     nombres{end+1} = sprintf('Cordon %02d',k);
 end
@@ -69,6 +72,17 @@ pieza.setVisible(1,0);
 pieza.setPose(H_pieza);
 pieza.Scale([(L + 0.10)/0.40, 1, 1]);
 pieza.Recolor([0.62 0.64 0.68]);
+
+%% Fijacion de la pieza (soportes laterales y puntos de soldadura)
+fij = {'soportes_laterales.stl','Soportes laterales',[0.15 0.35 0.75];
+       'puntos_soldadura.stl','Puntos de soldadura',[0.55 0.35 0.20]};
+for k=1:2
+    obj = RDK.AddFile(fullfile(carpeta,fij{k,1}));
+    obj.setName(fij{k,2});
+    obj.setVisible(1,0);
+    obj.setPose(H_pieza);
+    obj.Recolor(fij{k,3});
+end
 
 %% Mesa de soldadura
 h_mesa = O_p(3) - 0.00635;
